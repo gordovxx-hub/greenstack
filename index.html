@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GreenStack - Estufa Vertical Modular | VIVA</title>
+<meta name="description" content="GreenStack é uma estufa modular inteligente projetada para o cultivo indoor de vegetais, permitindo que qualquer pessoa cultive alimentos frescos em casa usando muito pouco espaço.">
+<meta name="keywords" content="estufa, cultivo vertical, jardinagem indoor, modular, sustentável, VIVA, GreenStack, agricultura urbana">
+<meta name="author" content="VIVA">
+<meta property="og:title" content="GreenStack - Cultive o Futuro Verticalmente">
+<meta property="og:description" content="Uma estufa modular inteligente projetada para o cultivo indoor de vegetais.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#3BB54A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{--primary:#3BB54A;--primary-dark:#2d9239;--primary-light:#6fcf7d;--primary-glow:rgba(59,181,74,.25);--white:#fff;--gray-50:#f8faf8;--gray-100:#f1f5f1;--gray-200:#e2e8e2;--gray-300:#cbd5cb;--gray-500:#64748b;--gray-700:#334155;--gray-900:#0f172a;--radius-sm:12px;--radius-md:20px;--radius-lg:32px;--radius-xl:40px;--shadow-sm:0 4px 24px rgba(0,0,0,.04);--shadow-md:0 8px 40px rgba(0,0,0,.06);--shadow-lg:0 20px 60px rgba(0,0,0,.08);--shadow-xl:0 32px 80px rgba(0,0,0,.1);--transition:all .4s cubic-bezier(.25,.46,.45,.94);--font-sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;--font-display:'Manrope','Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:var(--font-sans);background:var(--white);color:var(--gray-900);overflow-x:hidden;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+::selection{background:var(--primary);color:var(--white)}
+::-webkit-scrollbar{width:8px}
+::-webkit-scrollbar-track{background:var(--gray-50)}
+::-webkit-scrollbar-thumb{background:var(--gray-300);border-radius:4px}
+::-webkit-scrollbar-thumb:hover{background:var(--primary)}
+img{max-width:100%;height:auto;display:block}
+a{text-decoration:none;color:inherit}
+.container{width:100%;max-width:1200px;margin:0 auto;padding:0 24px}
+@media(min-width:768px){.container{padding:0 40px}}
+@media(min-width:1200px){.container{padding:0 60px}}
+.section{padding:100px 0;position:relative}
+@media(min-width:768px){.section{padding:140px 0}}
+@media(max-width:767px){.section{padding:70px 0}}
+.section-label{display:inline-flex;align-items:center;gap:8px;font-size:.75rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--primary);background:rgba(59,181,74,.08);padding:6px 16px;border-radius:100px;margin-bottom:20px}
+.section-title{font-family:var(--font-display);font-size:clamp(2rem,5vw,3.5rem);font-weight:800;line-height:1.1;letter-spacing:-.03em;margin-bottom:20px}
+.section-sub{font-size:clamp(1rem,1.15vw,1.15rem);color:var(--gray-500);max-width:600px;line-height:1.7}
+.section-header{text-align:center;margin-bottom:60px}
+.section-header .section-sub{margin:0 auto}
+/* Nav */
+.nav{position:fixed;top:0;left:0;width:100%;z-index:1000;padding:16px 0;transition:var(--transition);background:transparent}
+.nav.scrolled{background:rgba(255,255,255,.8);backdrop-filter:blur(20px) saturate(1.8);-webkit-backdrop-filter:blur(20px) saturate(1.8);box-shadow:0 1px 0 rgba(0,0,0,.05);padding:12px 0}
+.nav .container{display:flex;align-items:center;justify-content:space-between}
+.nav-logo{display:flex;align-items:center;gap:10px;font-family:var(--font-display);font-weight:800;font-size:1.25rem;color:var(--gray-900)}
+.nav-logo img{width:48px;height:48px}
+.nav-logo span{color:var(--gray-500);font-weight:500}
+.nav-links{display:none;gap:32px;align-items:center}
+@media(min-width:768px){.nav-links{display:flex}}
+.nav-links a{font-size:.875rem;font-weight:500;color:var(--gray-500);transition:var(--transition);position:relative}
+.nav-links a::after{content:'';position:absolute;bottom:-2px;left:0;width:0;height:2px;background:var(--primary);transition:var(--transition)}
+.nav-links a:hover{color:var(--gray-900)}
+.nav-links a:hover::after{width:100%}
+.nav-cta{display:none;padding:10px 24px;background:var(--gray-900);color:var(--white);border-radius:100px;font-size:.875rem;font-weight:600;transition:var(--transition)}
+@media(min-width:768px){.nav-cta{display:inline-block}}
+.nav-cta:hover{background:var(--primary);transform:translateY(-2px);box-shadow:0 8px 24px rgba(59,181,74,.35)}
+.nav-mobile{display:flex;align-items:center;gap:12px}
+@media(min-width:768px){.nav-mobile{display:none}}
+.nav-hamburger{width:24px;height:24px;display:flex;flex-direction:column;justify-content:center;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+.nav-hamburger span{display:block;height:2px;background:var(--gray-900);border-radius:2px;transition:var(--transition)}
+.nav-hamburger.active span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
+.nav-hamburger.active span:nth-child(2){opacity:0}
+.nav-hamburger.active span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
+/* Hero */
+.hero{min-height:100vh;display:flex;align-items:center;padding-top:80px;position:relative;overflow:hidden}
+.hero-bg{position:absolute;inset:0;z-index:0}
+.hero-gradient{position:absolute;top:-50%;right:-20%;width:800px;height:800px;background:radial-gradient(circle,rgba(59,181,74,.12) 0%,transparent 70%);border-radius:50%;animation:floatGradient 20s ease-in-out infinite}
+.hero-gradient-2{position:absolute;bottom:-30%;left:-10%;width:600px;height:600px;background:radial-gradient(circle,rgba(59,181,74,.08) 0%,transparent 70%);border-radius:50%;animation:floatGradient 25s ease-in-out infinite reverse}
+@keyframes floatGradient{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(30px,-30px) scale(1.05)}66%{transform:translate(-20px,20px) scale(.95)}}
+.hero .container{position:relative;z-index:1;display:grid;grid-template-columns:1fr;gap:60px;align-items:center}
+@media(min-width:992px){.hero .container{grid-template-columns:1fr 1fr;gap:80px}}
+.hero-content{max-width:600px}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(59,181,74,.08);border:1px solid rgba(59,181,74,.15);padding:6px 16px 6px 8px;border-radius:100px;font-size:.8rem;font-weight:600;color:var(--primary);margin-bottom:28px;animation:fadeInUp .8s ease-out}
+.hero-badge-dot{width:8px;height:8px;background:var(--primary);border-radius:50%;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.8)}}
+.hero h1{font-family:var(--font-display);font-size:clamp(2.8rem,6vw,4.5rem);font-weight:900;line-height:1.05;letter-spacing:-.04em;margin-bottom:24px;animation:fadeInUp .8s ease-out .1s both}
+.hero h1 span{background:linear-gradient(135deg,var(--primary),var(--primary-light));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero p{font-size:clamp(1rem,1.2vw,1.2rem);color:var(--gray-500);line-height:1.7;margin-bottom:36px;max-width:520px;animation:fadeInUp .8s ease-out .2s both}
+.hero-buttons{display:flex;gap:16px;flex-wrap:wrap;animation:fadeInUp .8s ease-out .3s both}
+.btn-primary{display:inline-flex;align-items:center;gap:10px;padding:16px 32px;background:var(--gray-900);color:var(--white);border-radius:100px;font-weight:600;font-size:.95rem;border:none;cursor:pointer;transition:var(--transition);position:relative;overflow:hidden}
+.btn-primary::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,var(--primary),var(--primary-dark));opacity:0;transition:var(--transition)}
+.btn-primary:hover::before{opacity:1}
+.btn-primary span,.btn-primary svg{position:relative;z-index:1}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(59,181,74,.35)}
+.btn-primary svg{transition:transform .3s ease}
+.btn-primary:hover svg{transform:translateX(4px)}
+.btn-secondary{display:inline-flex;align-items:center;gap:10px;padding:16px 32px;background:transparent;color:var(--gray-900);border-radius:100px;font-weight:600;font-size:.95rem;border:1px solid var(--gray-200);cursor:pointer;transition:var(--transition)}
+.btn-secondary:hover{background:var(--gray-50);border-color:var(--gray-300);transform:translateY(-3px);box-shadow:var(--shadow-sm)}
+/* Hero Visualization */
+.hero-visual{position:relative;display:flex;align-items:center;justify-content:center;min-height:400px;animation:fadeInUp 1s ease-out .4s both}
+@media(min-width:992px){.hero-visual{min-height:600px}}
+.hero-visual-glow{position:absolute;width:500px;height:500px;background:radial-gradient(circle,rgba(59,181,74,.15) 0%,transparent 60%);border-radius:50%;animation:pulseGlow 4s ease-in-out infinite}
+@keyframes pulseGlow{0%,100%{transform:scale(1);opacity:.6}50%{transform:scale(1.1);opacity:1}}
+.greenhouse-3d{position:relative;width:280px;height:480px;perspective:1000px;transform-style:preserve-3d;animation:float 6s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-20px)}}
+@media(min-width:768px){.greenhouse-3d{width:320px;height:520px}}
+.greenhouse-base{position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.1),rgba(255,255,255,.05));border:2px solid rgba(59,181,74,.2);border-radius:16px;backdrop-filter:blur(4px);overflow:hidden;transform:rotateY(-5deg) rotateX(2deg);box-shadow:0 30px 80px rgba(59,181,74,.15),inset 0 0 60px rgba(59,181,74,.05)}
+.greenhouse-frame{position:absolute;inset:0;border:1.5px solid rgba(100,116,139,.15);border-radius:14px}
+.greenhouse-frame-v{position:absolute;left:50%;top:0;width:1.5px;height:100%;background:rgba(100,116,139,.1);transform:translateX(-50%)}
+.greenhouse-frame-h{position:absolute;top:25%;left:0;width:100%;height:1.5px;background:rgba(100,116,139,.1)}
+.greenhouse-frame-h:nth-child(3){top:50%}
+.greenhouse-frame-h:nth-child(4){top:75%}
+.greenhouse-module{position:absolute;left:8%;right:8%;height:22%;border-radius:10px;background:linear-gradient(180deg,rgba(59,181,74,.06),rgba(59,181,74,.02));border:1px solid rgba(59,181,74,.1);overflow:hidden}
+.greenhouse-module:nth-child(5){top:3%}
+.greenhouse-module:nth-child(6){top:27%}
+.greenhouse-module:nth-child(7){top:51%}
+.greenhouse-module:nth-child(8){top:75%}
+.greenhouse-leaves{position:absolute;bottom:2px;left:10%;right:10%;height:40%;display:flex;gap:4px;align-items:flex-end;justify-content:center}
+.greenhouse-leaf{width:20%;height:30%;background:linear-gradient(180deg,var(--primary-light),var(--primary));border-radius:50% 50% 50% 50% / 60% 60% 40% 40%;opacity:.7;animation:leafSway 3s ease-in-out infinite}
+.greenhouse-leaf:nth-child(2){height:45%;animation-delay:.3s}
+.greenhouse-leaf:nth-child(3){height:35%;animation-delay:.6s}
+.greenhouse-leaf:nth-child(4){height:50%;animation-delay:.2s}
+.greenhouse-leaf:nth-child(5){height:25%;animation-delay:.8s}
+@keyframes leafSway{0%,100%{transform:rotate(0deg)}25%{transform:rotate(2deg)}75%{transform:rotate(-2deg)}}
+.greenhouse-led{position:absolute;top:4px;left:5%;right:5%;height:3px;background:linear-gradient(90deg,transparent,rgba(59,181,74,.4),rgba(144,238,144,.3),rgba(59,181,74,.4),transparent);border-radius:2px;animation:ledPulse 2s ease-in-out infinite}
+@keyframes ledPulse{0%,100%{opacity:.6}50%{opacity:1}}
+.greenhouse-led:nth-child(10){top:28%}
+.greenhouse-led:nth-child(11){top:52%}
+.greenhouse-led:nth-child(12){top:76%}
+.greenhouse-glow{position:absolute;top:50%;left:50%;width:300px;height:300px;background:radial-gradient(circle,rgba(59,181,74,.08),transparent 70%);transform:translate(-50%,-50%);border-radius:50%;animation:pulseGlow 3s ease-in-out infinite}
+.greenhouse-top{position:absolute;top:-20px;left:50%;transform:translateX(-50%);width:60%;height:20px;background:linear-gradient(180deg,rgba(100,116,139,.12),transparent);border-radius:4px 4px 0 0}
+.greenhouse-bottom{position:absolute;bottom:-10px;left:10%;right:10%;height:10px;background:rgba(100,116,139,.08);border-radius:0 0 8px 8px}
+.hero-floating-particles{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.hero-particle{position:absolute;width:4px;height:4px;background:var(--primary);border-radius:50%;opacity:.3;animation:particleFloat 8s infinite}
+@keyframes particleFloat{0%{transform:translateY(100vh) scale(0);opacity:0}20%{opacity:.3}80%{opacity:.3}100%{transform:translateY(-100px) scale(1);opacity:0}}
+/* Badges */
+.badges{padding:60px 0;position:relative}
+.badges::before{content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);width:80%;height:1px;background:linear-gradient(90deg,transparent,var(--gray-200),transparent)}
+.badges-grid{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;max-width:900px;margin:0 auto}
+.badge-item{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;background:var(--gray-50);border:1px solid var(--gray-100);border-radius:100px;font-size:.8rem;font-weight:500;color:var(--gray-700);transition:var(--transition);animation:fadeInUp .6s ease-out both}
+.badge-item:hover{background:rgba(59,181,74,.06);border-color:rgba(59,181,74,.2);color:var(--primary);transform:translateY(-2px);box-shadow:0 4px 16px rgba(59,181,74,.1)}
+.badge-item svg,
+.badge-item img{width:14px;height:14px;color:var(--primary);flex-shrink:0}
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr;gap:60px;align-items:center}
+@media(min-width:992px){.about-grid{grid-template-columns:1fr 1fr;gap:80px}}
+.about-image{position:relative;border-radius:var(--radius-lg);overflow:hidden;background:linear-gradient(135deg,rgba(59,181,74,.05),rgba(59,181,74,.02));border:1px solid rgba(59,181,74,.08);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;animation:fadeInUp .8s ease-out}
+.about-image-glow{position:absolute;width:400px;height:400px;background:radial-gradient(circle,rgba(59,181,74,.1),transparent 60%);border-radius:50%;animation:pulseGlow 4s ease-in-out infinite}
+.about-image-scene{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:16px}
+.about-image-table{width:200px;height:120px;background:linear-gradient(135deg,rgba(255,255,255,.4),rgba(255,255,255,.1));border:1px solid rgba(59,181,74,.15);border-radius:12px;position:relative;backdrop-filter:blur(4px)}
+.about-image-table::after{content:'';position:absolute;top:-20px;left:50%;transform:translateX(-50%);width:120px;height:16px;background:rgba(59,181,74,.12);border-radius:4px;box-shadow:0 0 20px rgba(59,181,74,.1)}
+.about-image-table::before{content:'';position:absolute;bottom:0;left:10%;right:10%;height:3px;background:linear-gradient(90deg,transparent,rgba(59,181,74,.2),transparent);border-radius:2px}
+.about-image-leaves{display:flex;gap:6px;margin-top:8px}
+.about-image-leaves span{width:16px;height:40px;background:linear-gradient(180deg,var(--primary-light),var(--primary));border-radius:50% 50% 50% 50% / 60% 60% 40% 40%;opacity:.6}
+.about-features{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+.about-feature{display:flex;align-items:center;gap:10px;font-size:.9rem;color:var(--gray-700);font-weight:500}
+.about-feature svg{width:18px;height:18px;color:var(--primary);flex-shrink:0}
+/* Features */
+.features-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px}
+.feature-card{background:var(--white);border:1px solid var(--gray-100);border-radius:var(--radius-md);padding:32px 28px;transition:var(--transition);position:relative;overflow:hidden;cursor:default}
+.feature-card::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(59,181,74,.03),transparent);opacity:0;transition:var(--transition)}
+.feature-card:hover{border-color:rgba(59,181,74,.15);box-shadow:0 20px 60px rgba(0,0,0,.06);transform:translateY(-4px)}
+.feature-card:hover::before{opacity:1}
+.feature-card-icon{width:48px;height:48px;background:rgba(59,181,74,.08);border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:18px;transition:var(--transition)}
+.feature-card:hover .feature-card-icon{background:rgba(59,181,74,.15);transform:scale(1.05)}
+.feature-card-icon svg{width:22px;height:22px;color:var(--primary)}
+.feature-card h3{font-family:var(--font-display);font-size:1.1rem;font-weight:700;margin-bottom:10px}
+.feature-card p{font-size:.9rem;color:var(--gray-500);line-height:1.6}
+/* How It Works */
+.how-container{position:relative;overflow-x:auto;overflow-y:hidden;padding:40px 0 60px;-ms-overflow-style:none;scrollbar-width:none}
+.how-container::-webkit-scrollbar{display:none}
+.how-timeline{display:flex;gap:0;min-width:0;width:100%;justify-content:space-between;position:relative}
+@media(max-width:991px){.how-timeline{flex-direction:column;gap:32px;min-width:0}}
+.how-step{flex:1;text-align:center;position:relative;padding:0 12px;opacity:0;transform:translateY(30px);transition:all .8s cubic-bezier(.25,.46,.45,.94)}
+.how-step.visible{opacity:1;transform:translateY(0)}
+@media(max-width:991px){.how-step{padding:24px 0;border-left:2px solid var(--gray-200);text-align:left;padding-left:40px;margin-left:16px}}
+.how-step-number{width:48px;height:48px;background:rgba(59,181,74,.08);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;font-family:var(--font-display);font-weight:800;font-size:1rem;color:var(--primary);border:1px solid rgba(59,181,74,.15);transition:var(--transition)}
+@media(max-width:991px){.how-step-number{position:absolute;left:-24px;top:0;margin:0;background:var(--white);z-index:2}}
+.how-step.visible .how-step-number{background:var(--primary);color:var(--white);box-shadow:0 8px 24px rgba(59,181,74,.3)}
+.how-step-arrow{display:flex;align-items:center;justify-content:center;margin:16px 0;color:var(--gray-300);font-size:1.5rem}
+@media(max-width:991px){.how-step-arrow{transform:rotate(90deg);margin:16px 0 16px -16px}}
+.how-step h3{font-family:var(--font-display);font-size:1rem;font-weight:700;margin-bottom:8px}
+.how-step p{font-size:.85rem;color:var(--gray-500);line-height:1.5}
+.how-step-illustration{width:64px;height:64px;margin:0 auto 16px;background:rgba(59,181,74,.04);border-radius:16px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(59,181,74,.08)}
+@media(max-width:991px){.how-step-illustration{position:absolute;right:0;top:0;width:48px;height:48px;border-radius:12px}}
+.how-step-illustration svg{width:28px;height:28px;color:var(--primary)}
+/* Benefits */
+.benefits-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.benefit-card{display:flex;align-items:flex-start;gap:20px;padding:28px;background:var(--gray-50);border-radius:var(--radius-md);border:1px solid var(--gray-100);transition:var(--transition);cursor:default}
+.benefit-card:hover{background:var(--white);border-color:rgba(59,181,74,.15);box-shadow:var(--shadow-md);transform:translateY(-3px)}
+.benefit-card-icon{width:44px;height:44px;background:rgba(59,181,74,.08);border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.benefit-card-icon svg{width:20px;height:20px;color:var(--primary)}
+.benefit-card h4{font-family:var(--font-display);font-weight:600;font-size:.95rem;margin-bottom:4px}
+.benefit-card p{font-size:.85rem;color:var(--gray-500);line-height:1.5}
+/* Tech */
+.tech-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
+.tech-card{padding:28px;background:var(--white);border:1px solid var(--gray-100);border-radius:var(--radius-md);text-align:center;transition:var(--transition);cursor:default}
+.tech-card:hover{border-color:rgba(59,181,74,.2);box-shadow:var(--shadow-md);transform:translateY(-4px)}
+.tech-card-icon{width:56px;height:56px;margin:0 auto 16px;background:rgba(59,181,74,.06);border-radius:16px;display:flex;align-items:center;justify-content:center;transition:var(--transition)}
+.tech-card:hover .tech-card-icon{background:rgba(59,181,74,.12);transform:scale(1.1) rotate(5deg)}
+.tech-card-icon svg{width:24px;height:24px;color:var(--primary)}
+.tech-card h4{font-family:var(--font-display);font-weight:700;font-size:1rem;margin-bottom:8px}
+.tech-card p{font-size:.85rem;color:var(--gray-500);line-height:1.5}
+/* Sustainability */
+.sustainability-grid{display:grid;grid-template-columns:1fr;gap:60px;align-items:center}
+@media(min-width:992px){.sustainability-grid{grid-template-columns:1fr 1fr;gap:80px}}
+.sustainability-visual{position:relative;border-radius:var(--radius-lg);overflow:hidden;aspect-ratio:1;background:linear-gradient(135deg,rgba(59,181,74,.04),rgba(59,181,74,.01));border:1px solid rgba(59,181,74,.06);display:flex;align-items:center;justify-content:center}
+.sustainability-visual-glow{position:absolute;width:350px;height:350px;background:radial-gradient(circle,rgba(59,181,74,.1),transparent 60%);border-radius:50%;animation:pulseGlow 5s ease-in-out infinite}
+.sustainability-visual-scene{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:20px;justify-content:center;max-width:300px}
+.sus-icon{width:56px;height:56px;background:rgba(255,255,255,.4);backdrop-filter:blur(8px);border:1px solid rgba(59,181,74,.12);border-radius:16px;display:flex;align-items:center;justify-content:center;transition:var(--transition)}
+.sus-icon svg{width:24px;height:24px;color:var(--primary)}
+.sus-icon:hover{transform:scale(1.1);background:rgba(59,181,74,.08)}
+.sustainability-list{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
+.sustainability-item{display:flex;align-items:center;gap:12px;font-size:.9rem;color:var(--gray-700);font-weight:500}
+.sustainability-item::before{content:'\2713';color:var(--primary);font-weight:700;font-size:1.1rem}
+/* Specs */
+.specs-container{background:transparent;padding:0}
+.specs-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:767px){.specs-grid{grid-template-columns:1fr;gap:12px}}
+.spec-item{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;gap:16px;background:var(--white);border:1px solid var(--gray-100);border-radius:var(--radius-sm);transition:var(--transition);cursor:default}
+.spec-item:hover{border-color:rgba(59,181,74,.2);box-shadow:var(--shadow-md);transform:translateY(-2px);background:var(--white)}
+.spec-label{font-size:.9rem;color:var(--gray-500);font-weight:500}
+.spec-value{font-size:.9rem;font-weight:600;color:var(--gray-900);text-align:right}
+/* FAQ */
+.faq-list{max-width:800px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+.faq-item{border:1px solid var(--gray-100);border-radius:var(--radius-sm);overflow:hidden;transition:var(--transition)}
+.faq-item:hover{border-color:rgba(59,181,74,.15)}
+.faq-item.active{border-color:rgba(59,181,74,.2)}
+.faq-question{width:100%;padding:20px 24px;background:none;border:none;display:flex;align-items:center;justify-content:space-between;cursor:pointer;font-size:1rem;font-weight:600;color:var(--gray-900);text-align:left;font-family:var(--font-sans);transition:var(--transition)}
+.faq-item.active .faq-question{color:var(--primary)}
+.faq-question svg{width:20px;height:20px;color:var(--gray-400);transition:var(--transition);flex-shrink:0}
+.faq-item.active .faq-question svg{transform:rotate(180deg);color:var(--primary)}
+.faq-answer{padding:0 24px;max-height:0;overflow:hidden;transition:all .4s cubic-bezier(.25,.46,.45,.94)}
+.faq-item.active .faq-answer{max-height:300px;padding:0 24px 20px}
+.faq-answer p{font-size:.9rem;color:var(--gray-500);line-height:1.7}
+/* CTA */
+.cta-section{position:relative;overflow:hidden;text-align:center}
+.cta-bg{position:absolute;inset:0;z-index:0}
+.cta-gradient{position:absolute;top:50%;left:50%;width:800px;height:800px;background:radial-gradient(circle,rgba(59,181,74,.1),transparent 60%);transform:translate(-50%,-50%);border-radius:50%;animation:pulseGlow 6s ease-in-out infinite}
+.cta-section .container{position:relative;z-index:1;max-width:700px}
+.cta-section h2{font-size:clamp(2.2rem,4vw,3.5rem);font-weight:800;letter-spacing:-.03em;line-height:1.1;margin-bottom:20px}
+.cta-section p{font-size:1.1rem;color:var(--gray-500);margin-bottom:40px;line-height:1.7}
+.cta-section .btn-primary{padding:18px 40px;font-size:1rem}
+/* Footer */
+.footer{background:var(--gray-50);border-top:1px solid var(--gray-100);padding:60px 0 40px}
+.footer-grid{display:grid;grid-template-columns:1fr;gap:40px}
+@media(min-width:768px){.footer-grid{grid-template-columns:2fr 1fr 1fr}}
+.footer-brand{display:flex;flex-direction:column;gap:12px}
+.footer-logo{display:flex;align-items:center;gap:10px;font-family:var(--font-display);font-weight:800;font-size:1.25rem}
+.footer-logo img{width:44px;height:44px}
+.footer-brand p{font-size:.85rem;color:var(--gray-500);max-width:300px;line-height:1.6}
+.footer h4{font-size:.85rem;font-weight:700;margin-bottom:16px;text-transform:uppercase;letter-spacing:.05em;color:var(--gray-700)}
+.footer-links{display:flex;flex-direction:column;gap:10px}
+.footer-links a{font-size:.85rem;color:var(--gray-500);transition:var(--transition)}
+.footer-links a:hover{color:var(--primary)}
+.footer-bottom{margin-top:40px;padding-top:24px;border-top:1px solid var(--gray-200);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.8rem;color:var(--gray-500)}
+/* Animations */
+.fade-in{opacity:0;transform:translateY(40px);transition:all .8s cubic-bezier(.25,.46,.45,.94)}
+.fade-in.visible{opacity:1;transform:translateY(0)}
+.fade-in-left{opacity:0;transform:translateX(-40px);transition:all .8s cubic-bezier(.25,.46,.45,.94)}
+.fade-in-left.visible{opacity:1;transform:translateX(0)}
+.fade-in-right{opacity:0;transform:translateX(40px);transition:all .8s cubic-bezier(.25,.46,.45,.94)}
+.fade-in-right.visible{opacity:1;transform:translateX(0)}
+.fade-in-scale{opacity:0;transform:scale(.9);transition:all .8s cubic-bezier(.25,.46,.45,.94)}
+.fade-in-scale.visible{opacity:1;transform:scale(1)}
+@keyframes fadeInUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+.stagger-1{transition-delay:.1s!important}
+.stagger-2{transition-delay:.2s!important}
+.stagger-3{transition-delay:.3s!important}
+.stagger-4{transition-delay:.4s!important}
+.stagger-5{transition-delay:.5s!important}
+.stagger-6{transition-delay:.6s!important}
+.stagger-7{transition-delay:.7s!important}
+.stagger-8{transition-delay:.8s!important}
+.stagger-9{transition-delay:.9s!important}
+/* Mouse Glow */
+.mouse-glow{position:fixed;pointer-events:none;z-index:9999;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(59,181,74,.04),transparent 60%);transform:translate(-50%,-50%);transition:opacity .3s;will-change:transform}
+/* Parallax layers */
+.parallax-layer{will-change:transform}
+/* Responsive */
+@media(max-width:767px){
+.nav-links{display:none}
+.nav-cta{display:none}
+.hero h1{font-size:2.2rem}
+.hero p{font-size:1rem}
+.features-grid{grid-template-columns:1fr}
+.benefits-grid{grid-template-columns:1fr}
+.tech-grid{grid-template-columns:1fr 1fr}
+.sustainability-list{grid-template-columns:1fr}
+.specs-grid{grid-template-columns:1fr}
+.spec-item:nth-last-child(-n+2){border-bottom:1px solid var(--gray-100)}
+.footer-grid{grid-template-columns:1fr}
+}
+@media(min-width:768px) and (max-width:991px){
+.features-grid{grid-template-columns:1fr 1fr}
+.benefits-grid{grid-template-columns:1fr 1fr}
+}
+/* Smooth Scroller */
+.smooth-scroll{scroll-behavior:smooth}
+/* Counter */
+.counter{display:inline-block}
+/* Glass card variant */
+.glass-card{background:rgba(255,255,255,.6);backdrop-filter:blur(20px) saturate(1.5);-webkit-backdrop-filter:blur(20px) saturate(1.5);border:1px solid rgba(255,255,255,.8)}
+/* Hero decorative circles */
+.hero-circle{position:absolute;border-radius:50%;border:1px solid rgba(59,181,74,.06);pointer-events:none}
+.hero-circle-1{width:400px;height:400px;top:-100px;right:-100px;animation:spin 40s linear infinite}
+.hero-circle-2{width:300px;height:300px;bottom:-50px;left:-50px;animation:spin 30s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* Mobile menu */
+.mobile-menu{display:none;position:fixed;inset:0;background:rgba(255,255,255,.95);backdrop-filter:blur(20px);z-index:999;flex-direction:column;align-items:center;justify-content:center;gap:24px}
+.mobile-menu.open{display:flex}
+.mobile-menu a{font-size:1.5rem;font-weight:600;color:var(--gray-700);transition:var(--transition)}
+.mobile-menu a:hover{color:var(--primary)}
+/* button secondary on hero */
+.hero .btn-secondary{background:rgba(255,255,255,.6);backdrop-filter:blur(8px);border-color:var(--gray-200)}
+.hero .btn-secondary:hover{background:var(--white);border-color:var(--gray-300)}
+/* card tilt container */
+.tilt-card{transform-style:preserve-3d;will-change:transform}
+/* smooth divider */
+.section-divider{height:1px;background:linear-gradient(90deg,transparent,var(--gray-200),transparent);max-width:80%;margin:0 auto}
+/* floating particles in sections */
+.floating-particle{position:absolute;width:3px;height:3px;background:var(--primary);border-radius:50%;opacity:.15;pointer-events:none}
+/* Number highlight */
+.number-highlight{font-family:var(--font-display);font-size:2.5rem;font-weight:800;color:var(--primary);line-height:1}
+.number-label{font-size:.85rem;color:var(--gray-500);margin-top:4px}
+.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:600px;margin:30px auto 0;text-align:center}
+@media(max-width:767px){.stats-grid{grid-template-columns:repeat(3,1fr);gap:12px}}
+</style>
+</head>
+<body>
+
+<div class="mouse-glow" id="mouseGlow"></div>
+
+<!-- Nav -->
+<nav class="nav" id="nav">
+  <div class="container">
+    <a href="#" class="nav-logo">
+      <img src="gslogo.png" alt="GS Logo">
+      GreenStack <span>by</span>
+      <img src="VivalogoInvi.png" alt="VIVA Logo" style="height:64px;width:auto">
+    </a>
+    <div class="nav-links">
+      <a href="#about">Sobre</a>
+      <a href="#features">Recursos</a>
+      <a href="#how">Como Funciona</a>
+      <a href="#specs">Especificações</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="nav-mobile">
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about">Sobre</a>
+  <a href="#features">Recursos</a>
+  <a href="#how">Como Funciona</a>
+  <a href="#specs">Especificações</a>
+  <a href="#faq">FAQ</a>
+</div>
+
+<!-- Hero -->
+<section class="hero" id="hero">
+  <div class="hero-bg">
+    <div class="hero-gradient"></div>
+    <div class="hero-gradient-2"></div>
+    <div class="hero-circle hero-circle-1"></div>
+    <div class="hero-circle hero-circle-2"></div>
+  </div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="hero-badge-dot"></span>
+        Feira de Inovação MECTI 2026
+      </div>
+      <h1>Cultive o<br>Futuro <span>Verticalmente.</span></h1>
+      <p>GreenStack é uma estufa modular inteligente projetada para o cultivo indoor de vegetais, permitindo que qualquer pessoa cultive alimentos frescos em casa usando muito pouco espaço.</p>
+      <div class="stats-grid fade-in stagger-4" style="grid-template-columns:repeat(2,1fr)">
+        <div><div class="number-highlight"><span class="counter" data-target="40">0</span>%</div><div class="number-label">Menos Espaço</div></div>
+        <div><div class="number-highlight"><span class="counter" data-target="100">0</span>%</div><div class="number-label">Cultivo Interno</div></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-visual-glow"></div>
+      <div class="greenhouse-3d">
+        <div class="hero-visual-glow" style="position:absolute;inset:0;width:100%;height:100%"></div>
+        <img src="greenstack.png" alt="GreenStack Greenhouse" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;border-radius:16px;z-index:1">
+      </div>
+      <div class="hero-floating-particles" id="particles"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Badges -->
+<section class="badges">
+  <div class="container">
+    <div class="badges-grid">
+      <div class="badge-item stagger-1"><img src="Icons/plant.svg" alt="">Sustentável</div>
+      <div class="badge-item stagger-2"><img src="Icons/indoor.svg" alt="">Cultivo Indoor</div>
+      <div class="badge-item stagger-3"><img src="Icons/boxes.svg" alt="">Design Modular</div>
+      <div class="badge-item stagger-4"><img src="Icons/light.svg" alt="">Iluminação LED</div>
+      <div class="badge-item stagger-5"><img src="Icons/phone.svg" alt="">Controle Remoto</div>
+      <div class="badge-item stagger-6"><img src="Icons/lowmoney.svg" alt="">Baixo Custo</div>
+      <div class="badge-item stagger-7"><img src="Icons/space.svg" alt="">Economia de Espaço</div>
+      <div class="badge-item stagger-8"><img src="Icons/inovation.svg" alt="">Projeto de Inovação</div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-label">Sobre o GreenStack</div>
+      <h2 class="section-title">Agricultura Urbana,<br>Reimaginada para Pequenos Espaços</h2>
+      <p class="section-sub">GreenStack é uma estufa vertical modular criada para resolver um dos maiores problemas dos ambientes urbanos: a falta de espaço para cultivar vegetais.</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-image fade-in-left">
+        <div class="about-image-glow"></div>
+        <img src="greenstack2.png" alt="GreenStack" style="position:relative;z-index:1;width:90%;height:90%;object-fit:contain;border-radius:12px">
+      </div>
+      <div class="fade-in-right">
+        <p style="font-size:1.05rem;color:var(--gray-500);line-height:1.8;margin-bottom:24px">O projeto combina arquitetura modular com iluminação artificial, ventilação e controle remoto, tornando o cultivo de vegetais mais acessível para famílias e instituições de ensino.</p>
+        <div class="about-features">
+          <div class="about-feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Arquitetura Modular</div>
+          <div class="about-feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Iluminação LED</div>
+          <div class="about-feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Controle de Ventilação</div>
+          <div class="about-feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Monitoramento Remoto</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- Features -->
+<section class="section" id="features">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-label">Recursos</div>
+      <h2 class="section-title">Tudo que Você Precisa<br>para Cultivar em Casa</h2>
+      <p class="section-sub">Projetado para lares modernos, o GreenStack combina design elegante com funcionalidade poderosa.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card tilt-card fade-in stagger-1">
+        <div class="feature-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg></div>
+        <h3>Módulos Empilháveis</h3>
+        <p>Expanda verticalmente conforme necessário. Cada módulo se encaixa perfeitamente no próximo, permitindo potencial de crescimento ilimitado.</p>
+      </div>
+      <div class="feature-card tilt-card fade-in stagger-2">
+        <div class="feature-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 6V12L16 14"/></svg></div>
+        <h3>Luzes LED de Cultivo</h3>
+        <p>Iluminação LED de espectro total projetada para fotossíntese ideal, com ciclos automáticos de dia/noite.</p>
+      </div>
+      <div class="feature-card tilt-card fade-in stagger-3">
+        <div class="feature-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H8M8 12L6 10M8 12L6 14"/><path d="M20 12H16M16 12L18 10M16 12L18 14"/><rect x="2" y="6" width="20" height="12" rx="2"/></svg></div>
+        <h3>Controle Remoto</h3>
+        <p>Gerencie iluminação, ventilação e monitoramento de qualquer lugar através da interface web intuitiva.</p>
+      </div>
+      <div class="feature-card tilt-card fade-in stagger-4">
+        <div class="feature-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3L3 8L12 13L21 8L12 3Z"/><path d="M3 13L12 18L21 13"/><path d="M3 18L12 23L21 18"/></svg></div>
+        <h3>Instalação Simples</h3>
+        <p>Sem ferramentas necessárias. O design modular se encaixa em minutos, pronto para plantar imediatamente.</p>
+      </div>
+      <div class="feature-card tilt-card fade-in stagger-5">
+        <div class="feature-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22L12 2L22 22H2Z"/></svg></div>
+        <h3>Cultivo Indoor</h3>
+        <p>Cultive vegetais durante todo o ano, independentemente do clima, estação ou disponibilidade de espaço externo.</p>
+      </div>
+      <div class="feature-card tilt-card fade-in stagger-6">
+        <div class="feature-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L12 6M12 18L12 22M4.93 4.93L7.76 7.76M16.24 16.24L19.07 19.07M2 12H6M18 12H22M4.93 19.07L7.76 16.24M16.24 7.76L19.07 4.93"/></svg></div>
+        <h3>Baixo Custo</h3>
+        <p>Uma alternativa acessível aos sistemas hidropônicos comerciais, projetada para famílias comuns.</p>
+      </div>
+      <div class="feature-card tilt-card fade-in stagger-7">
+        <div class="feature-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M12 6V2M12 22V18M8 6V2M16 6V2"/></svg></div>
+        <h3>Otimização de Espaço</h3>
+        <p>O design vertical usa 40% menos espaço no chão do que os plantadores horizontais tradicionais.</p>
+      </div>
+      <div class="feature-card tilt-card fade-in stagger-8">
+        <div class="feature-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L15 9L22 9L16.5 14L18.5 21L12 17L5.5 21L7.5 14L2 9L9 9L12 2Z"/></svg></div>
+        <h3>Vegetais Frescos</h3>
+        <p>Colha alface e verduras crocantes e livres de agrotóxicos a poucos passos da sua cozinha.</p>
+      </div>
+      <div class="feature-card tilt-card fade-in stagger-9">
+        <div class="feature-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8C21 6.9 20.1 6 19 6H5C3.9 6 3 6.9 3 8V16C3 17.1 3.9 18 5 18H19C20.1 18 21 17.1 21 16Z"/><path d="M9 10H15"/></svg></div>
+        <h3>Design Moderno</h3>
+        <p>Uma estética minimalista que complementa qualquer ambiente doméstico ou sala de aula moderna.</p>
+      </div>
+      <div class="feature-card tilt-card fade-in stagger-9">
+        <div class="feature-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7L12 12L22 7L12 2Z"/><path d="M2 17L12 22L22 17"/><path d="M2 12L12 17L22 12"/></svg></div>
+        <h3>Estrutura Expansível</h3>
+        <p>Comece pequeno e expanda. Adicione módulos extras conforme sua confiança e ambições de colheita aumentam.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- How It Works -->
+<section class="section" id="how">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-label">Como Funciona</div>
+      <h2 class="section-title">Da Montagem à Colheita<br>em Cinco Passos Simples</h2>
+      <p class="section-sub">Começar com o GreenStack é muito fácil. Nenhuma experiência anterior em jardinagem é necessária.</p>
+    </div>
+  </div>
+  <div class="how-container">
+    <div class="container" style="overflow:visible">
+      <div class="how-timeline">
+        <div class="how-step fade-in stagger-1">
+          <div class="how-step-illustration"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 12L11 14L15 10"/></svg></div>
+          <div class="how-step-number">1</div>
+          <h3>Monte a Estrutura</h3>
+          <p>Empilhe os módulos de acrílico na estrutura metálica. Sem ferramentas.</p>
+          <div class="how-step-arrow">↓</div>
+        </div>
+        <div class="how-step fade-in stagger-2">
+          <div class="how-step-illustration"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="8" width="20" height="12" rx="2"/><path d="M12 2V8"/></svg></div>
+          <div class="how-step-number">2</div>
+          <h3>Adicione as Bandejas</h3>
+          <p>Insira as bandejas de cultivo com substrato e sementes ou mudas.</p>
+          <div class="how-step-arrow">↓</div>
+        </div>
+        <div class="how-step fade-in stagger-3">
+          <div class="how-step-illustration"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 6V12L16 14"/></svg></div>
+          <div class="how-step-number">3</div>
+          <h3>Ative Iluminação e Ventilação</h3>
+          <p>Ligue o sistema de LED integrado e o ventilador de resfriamento.</p>
+          <div class="how-step-arrow">↓</div>
+        </div>
+        <div class="how-step fade-in stagger-4">
+          <div class="how-step-illustration"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H8M8 12L6 10M8 12L6 14"/><path d="M20 12H16M16 12L18 10M16 12L18 14"/><rect x="2" y="6" width="20" height="12" rx="2"/></svg></div>
+          <div class="how-step-number">4</div>
+          <h3>Controle via Smart Switch</h3>
+          <p>Use o painel smart switch ou a interface web para gerenciar tudo.</p>
+          <div class="how-step-arrow">↓</div>
+        </div>
+        <div class="how-step fade-in stagger-5">
+          <div class="how-step-illustration"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L15 9L22 9L16.5 14L18.5 21L12 17L5.5 21L7.5 14L2 9L9 9L12 2Z"/></svg></div>
+          <div class="how-step-number">5</div>
+          <h3>Colha Vegetais Frescos</h3>
+          <p>Desfrute de vegetais crocantes cultivados em casa, colhidos direto da sua cozinha.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- Benefits -->
+<section class="section" id="benefits">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-label">Benefícios</div>
+      <h2 class="section-title">Por que Escolher<br>o GreenStack?</h2>
+      <p class="section-sub">Mais que uma estufa — uma atualização de estilo de vida para moradores urbanos.</p>
+    </div>
+    <div class="benefits-grid">
+      <div class="benefit-card fade-in stagger-1">
+        <div class="benefit-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M12 6V2M12 22V18"/></svg></div>
+        <div><h4>Usa Muito Pouco Espaço</h4><p>Design vertical cabe em qualquer canto, varanda ou bancada.</p></div>
+      </div>
+      <div class="benefit-card fade-in stagger-2">
+        <div class="benefit-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22V18L12 15L15 18V22"/></svg></div>
+        <div><h4>Perfeito para Apartamentos</h4><p>Não precisa de quintal. Ideal para espaços urbanos.</p></div>
+      </div>
+      <div class="benefit-card fade-in stagger-3">
+        <div class="benefit-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 6V12L16 14"/></svg></div>
+        <div><h4>Vegetais Frescos o Ano Todo</h4><p>Colheita contínua independentemente da estação ou clima.</p></div>
+      </div>
+      <div class="benefit-card fade-in stagger-4">
+        <div class="benefit-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7L12 12L22 7L12 2Z"/><path d="M2 17L12 22L22 17"/><path d="M2 12L12 17L22 12"/></svg></div>
+        <div><h4>Iluminação LED Contínua</h4><p>Espectro de luz otimizado para crescimento rápido e saudável.</p></div>
+      </div>
+      <div class="benefit-card fade-in stagger-5">
+        <div class="benefit-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L15 9L22 9L16.5 14L18.5 21L12 17L5.5 21L7.5 14L2 9L9 9L12 2Z"/></svg></div>
+        <div><h4>Fácil Manutenção</h4><p>Limpeza simples e pouca necessidade de manutenção.</p></div>
+      </div>
+      <div class="benefit-card fade-in stagger-6">
+        <div class="benefit-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg></div>
+        <div><h4>Design Expansível</h4><p>Adicione módulos conforme suas necessidades e confiança crescem.</p></div>
+      </div>
+      <div class="benefit-card fade-in stagger-7">
+        <div class="benefit-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7L12 12L22 7L12 2Z"/><path d="M2 17L12 22L22 17"/></svg></div>
+        <div><h4>Construção Acessível</h4><p>Qualidade premium a uma fração do custo de sistemas comerciais.</p></div>
+      </div>
+      <div class="benefit-card fade-in stagger-8">
+        <div class="benefit-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L15 9L22 9L16.5 14L18.5 21L12 17L5.5 21L7.5 14L2 9L9 9L12 2Z"/></svg></div>
+        <div><h4>Incentiva Alimentação Saudável</h4><p>Fácil acesso a verduras frescas promove melhor nutrição.</p></div>
+      </div>
+      <div class="benefit-card fade-in stagger-9">
+        <div class="benefit-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12L11 15L16 9"/></svg></div>
+        <div><h4>Apoia Práticas Sustentáveis</h4><p>Reduza quilômetros de transporte e desperdício de embalagens.</p></div>
+      </div>
+      <div class="benefit-card fade-in stagger-9">
+        <div class="benefit-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3H6L8 13H18L20 7H6"/><circle cx="9" cy="19" r="2"/><circle cx="17" cy="19" r="2"/></svg></div>
+        <div><h4>Ideal para Escolas e Projetos de Inovação</h4><p>Perfeito para educação STEM e feiras de ciências.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- Technology -->
+<section class="section" id="tech">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-label">Tecnologia</div>
+      <h2 class="section-title">Construído com<br>Tecnologias Web Modernas</h2>
+      <p class="section-sub">A interface de controle do GreenStack utiliza padrões web de ponta para uma experiência perfeita.</p>
+    </div>
+    <div class="tech-grid">
+      <div class="tech-card fade-in stagger-1">
+        <div class="tech-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7L12 12L22 7L12 2Z"/><path d="M2 17L12 22L22 17"/><path d="M2 12L12 17L22 12"/></svg></div>
+        <h4>HTML</h4>
+        <p>Estrutura de marcação semântica e acessível.</p>
+      </div>
+      <div class="tech-card fade-in stagger-2">
+        <div class="tech-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7L12 12L22 7L12 2Z"/><path d="M2 17L12 22L22 17"/><path d="M2 12L12 17L22 12"/></svg></div>
+        <h4>CSS</h4>
+        <p>Layouts modernos, animações e design responsivo.</p>
+      </div>
+      <div class="tech-card fade-in stagger-3">
+        <div class="tech-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7L12 12L22 7L12 2Z"/><path d="M2 17L12 22L22 17"/><path d="M2 12L12 17L22 12"/></svg></div>
+        <h4>JavaScript</h4>
+        <p>Controles interativos e atualizações em tempo real.</p>
+      </div>
+      <div class="tech-card fade-in stagger-4">
+        <div class="tech-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M8 12H16"/></svg></div>
+        <h4>Design Responsivo</h4>
+        <p>Experiência impecável em todos os dispositivos.</p>
+      </div>
+      <div class="tech-card fade-in stagger-5">
+        <div class="tech-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H8M8 12L6 10M8 12L6 14"/><path d="M20 12H16M16 12L18 10M16 12L18 14"/><rect x="2" y="6" width="20" height="12" rx="2"/></svg></div>
+        <h4>Integração Smart Switch</h4>
+        <p>Controle remoto de hardware via interface web.</p>
+      </div>
+      <div class="tech-card fade-in stagger-6">
+        <div class="tech-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1V3M12 21V23M3 12H1M23 12H21M5.64 5.64L4.22 4.22M19.78 19.78L18.36 18.36M5.64 18.36L4.22 19.78M19.78 4.22L18.36 5.64"/></svg></div>
+        <h4>Interface Interativa</h4>
+        <p>Controles intuitivos com feedback em tempo real.</p>
+      </div>
+      <div class="tech-card fade-in stagger-7">
+        <div class="tech-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L15 9L22 9L16.5 14L18.5 21L12 17L5.5 21L7.5 14L2 9L9 9L12 2Z"/></svg></div>
+        <h4>animações Suaves</h4>
+        <p>Transições suaves e microinterações.</p>
+      </div>
+      <div class="tech-card fade-in stagger-8">
+        <div class="tech-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12L11 15L16 9"/></svg></div>
+        <h4>Tecnologias Web Modernas</h4>
+        <p>Melhoria progressiva e stack preparado para o futuro.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- Sustainability -->
+<section class="section" id="sustainability">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-label">Sustentabilidade</div>
+      <h2 class="section-title">Construindo um Futuro<br>mais Verde, um Módulo de Cada Vez</h2>
+      <p class="section-sub">Cada GreenStack contribui para um sistema alimentar mais sustentável.</p>
+    </div>
+    <div class="sustainability-grid">
+      <div class="sustainability-visual fade-in-left">
+        <div class="sustainability-visual-glow"></div>
+        <div class="sustainability-visual-scene">
+          <div class="sus-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L15 9L22 9L16.5 14L18.5 21L12 17L5.5 21L7.5 14L2 9L9 9L12 2Z"/></svg></div>
+          <div class="sus-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M23 4L18 9M18 9L23 14M18 9H13"/><path d="M1 20L6 15M6 15L1 10M6 15H11"/></svg></div>
+          <div class="sus-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 2V12L17 17"/></svg></div>
+          <div class="sus-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22L12 2L22 22H2Z"/></svg></div>
+          <div class="sus-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21H16M12 17V21"/></svg></div>
+        </div>
+      </div>
+      <div class="fade-in-right">
+        <p style="font-size:1.05rem;color:var(--gray-500);line-height:1.8;margin-bottom:16px">Ao permitir a produção local de alimentos dentro de casa, o GreenStack reduz as emissões de transporte, otimiza o uso da terra e incentiva hábitos sustentáveis.</p>
+        <div class="sustainability-list">
+          <div class="sustainability-item">Produção local de alimentos</div>
+          <div class="sustainability-item">Transporte reduzido</div>
+          <div class="sustainability-item">Uso eficiente da terra</div>
+          <div class="sustainability-item">Agricultura vertical</div>
+          <div class="sustainability-item">Incentiva hábitos sustentáveis</div>
+          <div class="sustainability-item">Produção de alimentos dentro de casa</div>
+          <div class="sustainability-item" style="grid-column:1/-1">Espaço ocupado mínimo</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- Specs -->
+<section class="section" id="specs">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-label">Especificações</div>
+      <h2 class="section-title">Detalhes Técnicos</h2>
+      <p class="section-sub">Projetado com precisão para desempenho e durabilidade.</p>
+    </div>
+    <div class="specs-container fade-in-scale">
+      <div class="specs-grid">
+        <div class="spec-item"><span class="spec-label">Estrutura</span><span class="spec-value">Metal frame</span></div>
+        <div class="spec-item"><span class="spec-label">Painéis</span><span class="spec-value">Acrílico transparente</span></div>
+        <div class="spec-item"><span class="spec-label">Iluminação</span><span class="spec-value">LED para cultivo</span></div>
+        <div class="spec-item"><span class="spec-label">Resfriamento</span><span class="spec-value">Ventilador integrado</span></div>
+        <div class="spec-item"><span class="spec-label">Módulos</span><span class="spec-value">Unidades empilháveis</span></div>
+        <div class="spec-item"><span class="spec-label">Ambiente</span><span class="spec-value">Cultivo interno</span></div>
+        <div class="spec-item"><span class="spec-label">Controle Manual</span><span class="spec-value">Painel físico</span></div>
+        <div class="spec-item"><span class="spec-label">Controle Remoto</span><span class="spec-value">Interface web</span></div>
+        <div class="spec-item"><span class="spec-label">Expansão</span><span class="spec-value">Expansível verticalmente</span></div>
+        <div class="spec-item"><span class="spec-label">Construção</span><span class="spec-value">Montagem modular</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-label">FAQ</div>
+      <h2 class="section-title">Perguntas<br>Frequentes</h2>
+      <p class="section-sub">Tudo que você precisa saber sobre o GreenStack.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item fade-in stagger-1">
+        <button class="faq-question">
+          O que é o GreenStack?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer"><p>GreenStack é um protótipo de estufa vertical modular projetada para o cultivo indoor de vegetais. Ele combina estrutura de acrílico, iluminação LED, ventilação e controle remoto para permitir que qualquer pessoa cultive alimentos frescos em casa com espaço mínimo.</p></div>
+      </div>
+      <div class="faq-item fade-in stagger-2">
+        <button class="faq-question">
+          Para quem é?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer"><p>GreenStack foi projetado para famílias que moram em apartamentos, estudantes, educadores e qualquer pessoa interessada em jardinagem indoor. É especialmente adequado para feiras de inovação e projetos de educação STEM.</p></div>
+      </div>
+      <div class="faq-item fade-in stagger-3">
+        <button class="faq-question">
+          Pode ser expandido?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer"><p>Sim. O design modular permite empilhar unidades adicionais verticalmente. Você pode começar com um único módulo e expandir conforme necessário.</p></div>
+      </div>
+      <div class="faq-item fade-in stagger-4">
+        <button class="faq-question">
+          Como é controlado?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer"><p>GreenStack inclui um painel de controle manual e também pode ser controlado remotamente via interface web, permitindo gerenciar iluminação, ventilação e monitoramento de qualquer dispositivo.</p></div>
+      </div>
+      <div class="faq-item fade-in stagger-5">
+        <button class="faq-question">
+          Por que usar LEDs?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer"><p>As luzes LED de cultivo fornecem o espectro específico que as plantas necessitam para a fotossíntese, consomem energia mínima, produzem muito pouco calor e podem funcionar continuamente sem prejudicar as plantas.</p></div>
+      </div>
+      <div class="faq-item fade-in stagger-6">
+        <button class="faq-question">
+          É sustentável?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer"><p>Sim. O GreenStack promove a produção local de alimentos, reduz emissões de transporte, utiliza espaço mínimo de forma eficiente e incentiva hábitos de consumo sustentáveis.</p></div>
+      </div>
+      <div class="faq-item fade-in stagger-7">
+        <button class="faq-question">
+          É destinado à produção comercial?
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer"><p>Não. O GreenStack é um protótipo desenvolvido para fins de inovação e educação, projetado para demonstrar conceitos de agricultura vertical, design modular e agricultura inteligente.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section cta-section" id="contact">
+  <div class="cta-bg">
+    <div class="cta-gradient"></div>
+    <div class="hero-circle hero-circle-1" style="width:500px;height:500px;top:-200px;right:-200px"></div>
+  </div>
+  <div class="container">
+    <div class="fade-in-scale">
+      <div class="section-label" style="margin:0 auto 20px">Começar</div>
+      <h2>O Futuro da Agricultura<br>Urbana Começa Aqui.</h2>
+      <p>GreenStack transforma pequenos espaços em sistemas sustentáveis de produção de alimentos através de inovação, simplicidade e design inteligente.</p>
+      <a href="https://youtube.com/shorts/4eTS0mEV8k4?si=5T7QSeylZ7whtkrv" target="_blank" rel="noopener noreferrer" class="btn-primary">
+        <span>Assistir ao Vídeo</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          GreenStack
+          <img src="VivalogoInvi.png" alt="VIVA Logo" style="height:40px;width:auto">
+        </div>
+        <p style="color:var(--gray-500);font-size:.9rem;margin-top:4px">Um projeto VIVA — desenvolvido para a Feira de Inovação MECTI.</p>
+        <p style="color:var(--gray-400);font-size:.8rem;margin-top:8px">Inovação · Sustentabilidade · Tecnologia</p>
+      </div>
+      <div>
+        <h4>Projeto</h4>
+        <div class="footer-links">
+          <a href="#about">Sobre</a>
+          <a href="#features">Recursos</a>
+          <a href="#how">Como Funciona</a>
+          <a href="#specs">Especificações</a>
+          <a href="#faq">FAQ</a>
+        </div>
+      </div>
+      <div>
+        <h4>Marca</h4>
+        <div class="footer-links">
+          <a href="#">VIVA</a>
+          <a href="#">GreenStack</a>
+          <a href="https://www.secitec.mt.gov.br/mecti" target="_blank" rel="noopener noreferrer">MECTI 2026</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2025 VIVA — GreenStack. Todos os direitos reservados.</span>
+      <span>Desenvolvido para a Feira de Inovação MECTI</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+const observerOptions = {
+  threshold: 0.1,
+  rootMargin: '0px 0px -50px 0px'
+};
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, observerOptions);
+
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('.fade-in, .fade-in-left, .fade-in-right, .fade-in-scale').forEach(el => {
+    observer.observe(el);
+  });
+
+  document.querySelectorAll('.how-step').forEach(el => {
+    observer.observe(el);
+  });
+
+  document.querySelectorAll('.badge-item').forEach(el => {
+    observer.observe(el);
+  });
+
+  const nav = document.getElementById('nav');
+  let lastScroll = 0;
+  
+  window.addEventListener('scroll', () => {
+    const currentScroll = window.scrollY;
+    nav.classList.toggle('scrolled', currentScroll > 50);
+    lastScroll = currentScroll;
+  });
+
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('active');
+    mobileMenu.classList.toggle('open');
+    document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+  });
+
+  mobileMenu.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      hamburger.classList.remove('active');
+      mobileMenu.classList.remove('open');
+      document.body.style.overflow = '';
+    });
+  });
+
+  document.querySelectorAll('.faq-question').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.parentElement;
+      const isActive = item.classList.contains('active');
+      document.querySelectorAll('.faq-item.active').forEach(el => el.classList.remove('active'));
+      if (!isActive) item.classList.add('active');
+    });
+  });
+
+  const counters = document.querySelectorAll('.counter');
+  const counterObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const target = parseInt(entry.target.dataset.target);
+        animateCounter(entry.target, target);
+        counterObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.5 });
+
+  counters.forEach(c => counterObserver.observe(c));
+
+  function animateCounter(el, target) {
+    let current = 0;
+    const increment = Math.ceil(target / 60);
+    const timer = setInterval(() => {
+      current += increment;
+      if (current >= target) {
+        current = target;
+        clearInterval(timer);
+      }
+      el.textContent = current;
+    }, 25);
+  }
+
+  const tiltCards = document.querySelectorAll('.tilt-card');
+  
+  tiltCards.forEach(card => {
+    card.addEventListener('mousemove', (e) => {
+      const rect = card.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      const centerX = rect.width / 2;
+      const centerY = rect.height / 2;
+      const rotateX = (y - centerY) / 15;
+      const rotateY = (centerX - x) / 15;
+      card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-4px)`;
+    });
+
+    card.addEventListener('mouseleave', () => {
+      card.style.transform = 'perspective(1000px) rotateX(0) rotateY(0) translateY(0)';
+    });
+  });
+
+  const glow = document.getElementById('mouseGlow');
+  let glowX = -200, glowY = -200;
+  let targetGlowX = -200, targetGlowY = -200;
+
+  document.addEventListener('mousemove', (e) => {
+    targetGlowX = e.clientX;
+    targetGlowY = e.clientY;
+  });
+
+  function animateGlow() {
+    glowX += (targetGlowX - glowX) * 0.05;
+    glowY += (targetGlowY - glowY) * 0.05;
+    glow.style.transform = `translate(${glowX}px, ${glowY}px) translate(-50%, -50%)`;
+    requestAnimationFrame(animateGlow);
+  }
+  animateGlow();
+
+  const hero = document.getElementById('hero');
+  const greenhouse = document.querySelector('.greenhouse-3d');
+  const heroContent = document.querySelector('.hero-content');
+
+  window.addEventListener('scroll', () => {
+    const scrollY = window.scrollY;
+    if (scrollY < window.innerHeight) {
+      const progress = scrollY / window.innerHeight;
+      if (greenhouse) {
+        greenhouse.style.transform = `translateY(${progress * 40}px) scale(${1 - progress * 0.05})`;
+        greenhouse.style.opacity = 1 - progress * 0.3;
+      }
+      if (heroContent) {
+        heroContent.style.transform = `translateY(${progress * 20}px)`;
+        heroContent.style.opacity = 1 - progress * 0.15;
+      }
+    }
+  });
+
+  const particleContainer = document.getElementById('particles');
+  if (particleContainer) {
+    for (let i = 0; i < 15; i++) {
+      const particle = document.createElement('div');
+      particle.className = 'hero-particle';
+      particle.style.left = Math.random() * 100 + '%';
+      particle.style.animationDelay = Math.random() * 8 + 's';
+      particle.style.animationDuration = (6 + Math.random() * 6) + 's';
+      particle.style.width = (2 + Math.random() * 4) + 'px';
+      particle.style.height = particle.style.width;
+      particle.style.opacity = 0.1 + Math.random() * 0.2;
+      particleContainer.appendChild(particle);
+    }
+  }
+
+  document.querySelectorAll('.section').forEach(section => {
+    for (let i = 0; i < 4; i++) {
+      const particle = document.createElement('div');
+      particle.className = 'floating-particle';
+      particle.style.left = Math.random() * 100 + '%';
+      particle.style.top = Math.random() * 100 + '%';
+      particle.style.animation = `floatGradient ${12 + Math.random() * 8}s ease-in-out infinite`;
+      particle.style.animationDelay = Math.random() * 4 + 's';
+      section.appendChild(particle);
+    }
+  });
+});
+
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function(e) {
+    e.preventDefault();
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      const navHeight = 80;
+      const top = target.getBoundingClientRect().top + window.scrollY - navHeight;
+      window.scrollTo({ top, behavior: 'smooth' });
+    }
+  });
+});
+
+let resizeTimer;
+window.addEventListener('resize', () => {
+  clearTimeout(resizeTimer);
+  resizeTimer = setTimeout(() => {}, 250);
+});
+</script>
+</body>
+</html>
